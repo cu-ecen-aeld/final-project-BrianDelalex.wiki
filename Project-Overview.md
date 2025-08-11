@@ -35,3 +35,4 @@ Driver and sample application code will be hosted in a repository at https://git
 BrianDelalex
 
 # Schedule Page
+[Link to the schedule page](https://github.com/users/BrianDelalex/projects/1)
