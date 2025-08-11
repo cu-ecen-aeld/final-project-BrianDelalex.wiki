@@ -1,6 +1,7 @@
 # Overview
 ## Goals
-This project will develop a IR receiver driver for Linux on a RaspberryPi 5. The goal is to send command to the raspberry using an IR remote control. The commands will be handle by the driver and then send to registered user space applications. An user application should be able to register to the driver in order to get information when a button is pressed on the remote controller, using the information given by the driver the application can do specific task based on which button as been pressed (e.g. start playing music).
+This project will develop a IR receiver driver for Linux on a RaspberryPi 5. The goal is to send command to the raspberry using an IR remote control. The commands will be handle by the driver and then send to registered user space applications. An user application should be able to register to the driver in order to get information when a button is pressed on the remote controller, using the information given by the driver the application can do specific task based on which button as been pressed (e.g. start playing music).  
+The driver will light the led when it receive a command from the IR Receiver.
 
 [[https://github.com/cu-ecen-aeld/final-project-BrianDelalex/blob/main/media/block_diagram.png|alt=block diagram]]
 
