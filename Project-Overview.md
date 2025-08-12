@@ -18,21 +18,18 @@ RaspberryPi 5 that I'll provide.
 N/A
 
 # Previously Discussed Content
-N/A
+I'll rely on the work that I've already done during assignments for Yocto.
 
 # New Content
 GPIO Driver development.  
 Using SIGNAL for IPC (Inter Process Communication) between the driver and user-space applications.
 
 # Shared Material
-I'll rely on the work that I've already done during assignments for Yocto.
+N/A
 
 # Source Code Organization
 Yocto repository will be hosted at https://github.com/cu-ecen-aeld/final-project-BrianDelalex  
 Driver and sample application code will be hosted in a repository at https://github.com/BrianDelalex/simple-ir-driver
-
-# Team project members:
-BrianDelalex
 
 # Schedule Page
 [Link to the schedule page](https://github.com/users/BrianDelalex/projects/1)
