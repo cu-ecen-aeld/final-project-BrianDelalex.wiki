@@ -21,7 +21,7 @@ I'll use the IR_Commander arduino sketch to identify IR Control remote signals. 
 I'll rely on the work that I've already done during assignments for Yocto.
 
 # New Content
-GPIO Driver development.  
+GPIO Driver development (Linux IRQ Handling, kthread, timer).  
 Using SIGNAL for IPC (Inter Process Communication) between the driver and user-space applications.
 
 # Shared Material
