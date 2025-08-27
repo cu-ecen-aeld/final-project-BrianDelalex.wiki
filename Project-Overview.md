@@ -34,6 +34,9 @@ Driver and sample application code will be hosted in a repository at https://git
 # Schedule Page
 [Link to the schedule page](https://github.com/users/BrianDelalex/projects/1)
 
+# Student Video Demos
+[BrianDelalex's final project video page](https://github.com/cu-ecen-aeld/final-project-BrianDelalex/wiki/BrianDelalex's-Final-Project-Video)
+
 # Future works
 Adding a desktop environment to the target Linux.
 Mapping actions to the different signals that the user-space application receive from the module.
