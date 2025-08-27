@@ -2,7 +2,7 @@
 This page provide's an overview of BrianDelalex contribution to the AESD Final Project.
 
 # Video Outline
-See the video [here](https://youtu.be/tHwzTuIHgPw)
+See the video [here](https://youtu.be/JeOsaqMd_sA)
 
 The video demonstrates:
 * The final circuit.
